@@ -11,16 +11,16 @@ and has no ads, accounts, analytics or tracking. Everything stays on your home n
 
 ## Status
 
-Early, version 0.1. It has been used on **one** TV so far (an Android 11 TV with a 32-bit ARM chip),
-mirroring an iPhone's screen at 1080p. Not yet checked: audio quality, long sessions, rotation,
-other TV brands, and 64-bit TVs. Reports from other TVs are very welcome (see
-[Reporting a problem](#reporting-a-problem)).
+Early, version 0.1. An earlier build mirrored an iPhone's screen at 1080p on one TV (Android 11,
+32-bit ARM). The current code (OpenSSL 3.5, 64-bit support) has **not yet been re-tested on a TV**,
+and audio, long sessions, rotation, other TV brands and 64-bit TVs are still unchecked.
+Reports from other TVs are very welcome (see [Reporting a problem](#reporting-a-problem)).
 
-**What works:** screen mirroring with video, a PIN option, choosing the name shown on the iPhone,
+**Features:** full-screen mirroring, an optional PIN, choosing the name shown on the iPhone,
 720p/1080p and 30/60 fps, starting when the TV turns on, and an on-screen diagnostics page.
 
-**Not supported:** casting videos from apps "to AirPlay" as a stream (only full-screen mirroring),
-DRM-protected video (Netflix and similar apps show a black screen, which is intended by those apps).
+**Not supported:** sending videos from apps to the TV as a stream (only full-screen mirroring),
+and DRM-protected video, which apps like Netflix block from being mirrored.
 
 ## Requirements
 
@@ -30,11 +30,13 @@ DRM-protected video (Netflix and similar apps show a black screen, which is inte
 
 ## Install
 
-Download the APK from [Releases](https://github.com/karthi-98/tellyporter/releases), then either:
+There is no downloadable release yet. Until the first one appears under
+[Releases](https://github.com/karthi-98/tellyporter/releases), [build the APK from source](#build-from-source).
+Then install it on the TV in one of these ways:
 
 - **USB stick:** copy the APK onto a USB stick and plug it into the TV. Open it with a file manager
   on the TV, and allow "Install unknown apps" for that file manager when asked.
-- **adb:** with developer options and USB/network debugging on, run `adb install -r tellyporter.apk`.
+- **adb:** with developer options and USB/network debugging on, run `adb install -r app-release.apk`.
 
 **Optional, recommended:** let TellyPorter come to the front by itself when an iPhone connects.
 Android TV has no settings screen for this, so grant it once over adb:
