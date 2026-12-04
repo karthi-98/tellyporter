@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 320x180 TV home-row banner: black card, white TV-and-phone glyph, TELLYPORTER wordmark. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#000000" />
+        </shape>
+    </item>
+    <item
+        android:width="320dp"
+        android:height="180dp"
+        android:drawable="@drawable/banner_art" />
+</layer-list>

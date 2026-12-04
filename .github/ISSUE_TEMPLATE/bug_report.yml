@@ -1,0 +1,35 @@
+name: Bug report
+description: Something doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: tv
+    attributes:
+      label: TV model and Android version
+      placeholder: e.g. Brand 55X1, Android 11
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: iPhone/iPad model and iOS version
+      placeholder: e.g. iPhone 15, iOS 26.1
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: TellyPorter version
+      description: Shown in Settings → About and licences.
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Attach a photo of Settings → Diagnostics on the TV, taken right after the problem.

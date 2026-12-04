@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- TV outline -->
+    <path
+        android:strokeWidth="4"
+        android:strokeColor="#FAFAFA"
+        android:fillColor="#00000000"
+        android:pathData="M40,52 h76 a8,8 0 0 1 8,8 v44 a8,8 0 0 1 -8,8 h-76 a8,8 0 0 1 -8,-8 v-44 a8,8 0 0 1 8,-8 z" />
+    <path
+        android:strokeWidth="4"
+        android:strokeColor="#FAFAFA"
+        android:strokeLineCap="round"
+        android:pathData="M62,126 h32" />
+    <!-- Phone inside, casting waves -->
+    <path
+        android:fillColor="#FAFAFA"
+        android:pathData="M70,64 h16 a3,3 0 0 1 3,3 v34 a3,3 0 0 1 -3,3 h-16 a3,3 0 0 1 -3,-3 v-34 a3,3 0 0 1 3,-3 z" />
+    <!-- Wordmark "TELLYPORTER" in a 5x7 pixel font, kept as shapes so the banner needs no font -->
+    <path
+        android:fillColor="#FAFAFA"
+        android:pathData="M148.0,70.0 h11.0 v2.2 h-11.0 z M152.4,72.2 h2.2 v2.2 h-2.2 z M152.4,74.4 h2.2 v2.2 h-2.2 z M152.4,76.6 h2.2 v2.2 h-2.2 z M152.4,78.8 h2.2 v2.2 h-2.2 z M152.4,81.0 h2.2 v2.2 h-2.2 z M152.4,83.2 h2.2 v2.2 h-2.2 z M161.2,70.0 h11.0 v2.2 h-11.0 z M161.2,72.2 h2.2 v2.2 h-2.2 z M161.2,74.4 h2.2 v2.2 h-2.2 z M161.2,76.6 h8.8 v2.2 h-8.8 z M161.2,78.8 h2.2 v2.2 h-2.2 z M161.2,81.0 h2.2 v2.2 h-2.2 z M161.2,83.2 h11.0 v2.2 h-11.0 z M174.4,70.0 h2.2 v2.2 h-2.2 z M174.4,72.2 h2.2 v2.2 h-2.2 z M174.4,74.4 h2.2 v2.2 h-2.2 z M174.4,76.6 h2.2 v2.2 h-2.2 z M174.4,78.8 h2.2 v2.2 h-2.2 z M174.4,81.0 h2.2 v2.2 h-2.2 z M174.4,83.2 h11.0 v2.2 h-11.0 z M187.6,70.0 h2.2 v2.2 h-2.2 z M187.6,72.2 h2.2 v2.2 h-2.2 z M187.6,74.4 h2.2 v2.2 h-2.2 z M187.6,76.6 h2.2 v2.2 h-2.2 z M187.6,78.8 h2.2 v2.2 h-2.2 z M187.6,81.0 h2.2 v2.2 h-2.2 z M187.6,83.2 h11.0 v2.2 h-11.0 z M200.8,70.0 h2.2 v2.2 h-2.2 z M209.6,70.0 h2.2 v2.2 h-2.2 z M200.8,72.2 h2.2 v2.2 h-2.2 z M209.6,72.2 h2.2 v2.2 h-2.2 z M203.0,74.4 h2.2 v2.2 h-2.2 z M207.4,74.4 h2.2 v2.2 h-2.2 z M205.2,76.6 h2.2 v2.2 h-2.2 z M205.2,78.8 h2.2 v2.2 h-2.2 z M205.2,81.0 h2.2 v2.2 h-2.2 z M205.2,83.2 h2.2 v2.2 h-2.2 z M214.0,70.0 h8.8 v2.2 h-8.8 z M214.0,72.2 h2.2 v2.2 h-2.2 z M222.8,72.2 h2.2 v2.2 h-2.2 z M214.0,74.4 h2.2 v2.2 h-2.2 z M222.8,74.4 h2.2 v2.2 h-2.2 z M214.0,76.6 h8.8 v2.2 h-8.8 z M214.0,78.8 h2.2 v2.2 h-2.2 z M214.0,81.0 h2.2 v2.2 h-2.2 z M214.0,83.2 h2.2 v2.2 h-2.2 z M229.4,70.0 h6.6 v2.2 h-6.6 z M227.2,72.2 h2.2 v2.2 h-2.2 z M236.0,72.2 h2.2 v2.2 h-2.2 z M227.2,74.4 h2.2 v2.2 h-2.2 z M236.0,74.4 h2.2 v2.2 h-2.2 z M227.2,76.6 h2.2 v2.2 h-2.2 z M236.0,76.6 h2.2 v2.2 h-2.2 z M227.2,78.8 h2.2 v2.2 h-2.2 z M236.0,78.8 h2.2 v2.2 h-2.2 z M227.2,81.0 h2.2 v2.2 h-2.2 z M236.0,81.0 h2.2 v2.2 h-2.2 z M229.4,83.2 h6.6 v2.2 h-6.6 z M240.4,70.0 h8.8 v2.2 h-8.8 z M240.4,72.2 h2.2 v2.2 h-2.2 z M249.2,72.2 h2.2 v2.2 h-2.2 z M240.4,74.4 h2.2 v2.2 h-2.2 z M249.2,74.4 h2.2 v2.2 h-2.2 z M240.4,76.6 h8.8 v2.2 h-8.8 z M240.4,78.8 h2.2 v2.2 h-2.2 z M244.8,78.8 h2.2 v2.2 h-2.2 z M240.4,81.0 h2.2 v2.2 h-2.2 z M247.0,81.0 h2.2 v2.2 h-2.2 z M240.4,83.2 h2.2 v2.2 h-2.2 z M249.2,83.2 h2.2 v2.2 h-2.2 z M253.6,70.0 h11.0 v2.2 h-11.0 z M258.0,72.2 h2.2 v2.2 h-2.2 z M258.0,74.4 h2.2 v2.2 h-2.2 z M258.0,76.6 h2.2 v2.2 h-2.2 z M258.0,78.8 h2.2 v2.2 h-2.2 z M258.0,81.0 h2.2 v2.2 h-2.2 z M258.0,83.2 h2.2 v2.2 h-2.2 z M266.8,70.0 h11.0 v2.2 h-11.0 z M266.8,72.2 h2.2 v2.2 h-2.2 z M266.8,74.4 h2.2 v2.2 h-2.2 z M266.8,76.6 h8.8 v2.2 h-8.8 z M266.8,78.8 h2.2 v2.2 h-2.2 z M266.8,81.0 h2.2 v2.2 h-2.2 z M266.8,83.2 h11.0 v2.2 h-11.0 z M280.0,70.0 h8.8 v2.2 h-8.8 z M280.0,72.2 h2.2 v2.2 h-2.2 z M288.8,72.2 h2.2 v2.2 h-2.2 z M280.0,74.4 h2.2 v2.2 h-2.2 z M288.8,74.4 h2.2 v2.2 h-2.2 z M280.0,76.6 h8.8 v2.2 h-8.8 z M280.0,78.8 h2.2 v2.2 h-2.2 z M284.4,78.8 h2.2 v2.2 h-2.2 z M280.0,81.0 h2.2 v2.2 h-2.2 z M286.6,81.0 h2.2 v2.2 h-2.2 z M280.0,83.2 h2.2 v2.2 h-2.2 z M288.8,83.2 h2.2 v2.2 h-2.2 z" />
+    <path
+        android:fillColor="#525252"
+        android:pathData="M148,96 h92 v4 h-92 z" />
+</vector>
